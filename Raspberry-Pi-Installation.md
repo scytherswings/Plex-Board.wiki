@@ -15,13 +15,13 @@ Last tested on 4/6/2017
 
 5. `sudo chmod 777 /opt -R`
 
-6. `rvm install 2.3.4 && rvm use 2.3.4@plexdashboard --create`
-   This may take a while. It has to compile from source because RaspberryPi is ARM and binaries are compiled and available for x86 etc. Grab a coffee, have a smoke, and then a beer.
-Perhaps consider finding a new hobby, like watching paint dry. Artists do that all the time, right?
+7. `git clone https://github.com/scytherswings/Plex-Board.git`
 
 7. `cd /opt/Plex-Board`
 
-8. `rvm use 2.3.4@plexdashboard`
+6. `rvm install 2.3.4 && rvm use 2.3.4@plexdashboard --create`
+   This may take a while. It has to compile from source because RaspberryPi is ARM and binaries are compiled and available for x86 etc. Grab a coffee, have a smoke, and then a beer.
+Perhaps consider finding a new hobby, like watching paint dry. Artists do that all the time, right?
 
 9. `./serverSetup.sh`
 This step could take a while, especially on older raspis, it has to compile native extensions in C.
