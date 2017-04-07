@@ -1,52 +1,36 @@
-# Plex-Board Windows Installation Instructions:
-By:  seanvree@hotmail.com
+#### These instructions were tested on Windows 10 as of 4/7/2017
 
+#### Please read through the instructions before you start! I don't want you to miss any steps.
 
-## Prerequisites:
-* git for windows
-* choco (Cygwin)
-* bundler (Cygwin)
-* Ruby for windows 
-* Puma
-* _gem install puma -v 2.13.4 -- --with-opt-dir=C:/RailsInstaller/openssl_ - may not be necessary now.
-* _gem install puma -- --with-opt-dir=C:/RailsInstaller/openssl_ 
-    (If error occurs when installing puma, do this:) Fix SSL Problem
-    https://github.com/hicknhack-software/rails-disco/wiki/Installing-puma-on-windows
-    \- may not be necessary now.
-## Install
-1. Clone poject to wherever you want it to run from: `git clone https://github.com/scytherswings/Plex-Board.git`
-2. Change to working DIR:  `cd Plex-Board`
-3. run serversetup:  `sh serversetup.sh`
+If you have any problems please let me know!
 
-## Configuration
-1. Check that `server_config.yml` has the correct settings:
-    * `asset_host` should be set to the address that you plan to use to reach the server. e.g. _http://plexdashboard.example.com:3000/_
+1. Install Cygwin for your platform (x86_64 most likely) http://www.cygwin.com/  
+(http://www.cygwin.com/setup-x86_64.exe)
 
-### (Optional) Register Plex-Board as a Windows service
-1. Download and install NSSM: https://nssm.cc/download
-2. Follow the configuration instructions: https://nssm.cc/usage
+2. Select the `dos2unix` package when installing Cygwin.
 
-### Possible Hiccups
-1. Installing `tzinfo-data` fails when running `serversetup.sh`
-```
-    "Compiling assets
-    rake aborted!
-    TZInfo::DataSourceNotFound: No source of timezone data could be found.
-    Please refer to http://tzinfo.github.io/datasourcenotfound for help resolving this error.
-    C:/Plex-Board/config/environment.rb:5:in `<top (required)>'
-    TZInfo::ZoneinfoDirectoryNotFound: 
-    None of the paths included in TZInfo::ZoneinfoDataSource.search_path are valid zoneinfo directories.
-    C:/Plex-Board/config/environment.rb:5:in `<top (required)>'
-    Tasks: TOP => environment
-    (See full trace by running task with --trace)"
-```
-  Resolution: 
-  1. cd to the root of the Plex-Board installation
-  2. Delete `Gemfile.lock`
-  3. Add this to the `Gemfile`
-```
-  gem 'tzinfo-data'
-```
-  4. Re-run `sh serversetup.sh`
+3. Install nodejs (You'll want the x64.msi) https://nodejs.org/en/download/ 
+(https://nodejs.org/dist/v6.10.2/node-v6.10.2-x64.msi)
 
+4. Download and install RailsInstaller https://s3.amazonaws.com/railsinstaller/Windows/railsinstaller-3.3.0.exe
 
+5. Configure git once it finishes.
+
+6. Using the "Command Prompt with Ruby on Rails" run: \
+
+`git clone https://github.com/scytherswings/Plex-Board.git`
+
+7. `cd C:\Sites\Plex-Board`
+
+8. `gem install bundler`
+
+9. `C:\cygwin64\bin\dos2unix.exe serverSetup.sh`
+
+10. `bash serverSetup.sh`
+
+11. Edit `server_config.yml` to use a valid IP on the machine. You can see the available IP addresses from `ipconfig`.
+ This file was located under `C:\Sites\Plex-Board\server_config.yml`
+
+12. To run the server: `bundle exec rails server puma -e production`
+
+Viola!
