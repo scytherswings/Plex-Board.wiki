@@ -1,3 +1,10 @@
-Welcome to the Plex-Board wiki!
+## Welcome to the Plex-Board wiki!
 
-Here goes nothing!
+### Installation Guides:
+
++ [Windows](https://github.com/scytherswings/Plex-Board/wiki/Windows-Installation)
+
++ [Raspberry Pi](https://github.com/scytherswings/Plex-Board/wiki/Raspberry-Pi-Installation)
+
+
+There will be more guides to come. Docker coming soon too!
