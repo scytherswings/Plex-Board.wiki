@@ -1,4 +1,3 @@
-# Raspberry Pi Install Instructions
 #### This was tested on an old Raspberry Pi B+ model from 2011.
 The install took about 4 hours because the raspi 1 is so slow. I don't recommend using the original raspi.
 
