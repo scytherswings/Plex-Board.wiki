@@ -13,7 +13,7 @@ Last tested on 4/6/2017
 
 4. `rvm requirements`
 
-5. `sudo chmod 777 /opt -R`
+5. `sudo chmod 777 /opt -R && cd /opt`
 
 7. `git clone https://github.com/scytherswings/Plex-Board.git`
 
