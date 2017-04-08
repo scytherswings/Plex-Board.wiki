@@ -11,7 +11,7 @@ If you have any problems please let me know!
 
 2. Select the `dos2unix` package when installing Cygwin. 
 
-    Make sure to select `All` when searching for the package! Then when you've found it, be sure to click on the `util`
+    Make sure to select `Full` when searching for the package! Then when you've found it, be sure to click on the `util`
 
     __Don't accidentally hit `Enter` when searching for this package! If you do, it will start the install without selecting this package!__
 
