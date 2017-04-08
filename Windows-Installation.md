@@ -24,6 +24,8 @@ If you have any problems please let me know!
 
 6. `git clone https://github.com/scytherswings/Plex-Board.git` Using the "Command Prompt with Ruby on Rails" that you just used to configure git.
 
+7. Close and re-open "Command Prompt with Ruby on Rails" with administrator priviliges. (Right-click on the application and hit "Run as administrator")
+
 7. `cd C:\Sites\Plex-Board`
 
 8. `gem install bundler`
