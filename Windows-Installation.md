@@ -37,6 +37,8 @@ If you have any problems please let me know!
 11. Edit `server_config.yml` to use a valid IP on the machine. You can see the available IP addresses from `ipconfig`.
  This file was located under `C:\Sites\Plex-Board\server_config.yml`
 
-12. To run the server: `bundle exec rails server puma -e production`
+12. To run the server: `bundle exec rails server puma -e production` --won't work currently because windows can't fork the process. need to edit `config/puma.rb` and change `daemonize true` to `daemonize false` 
+
+I will fix that soon. sorry.
 
 Viola!
