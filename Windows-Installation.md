@@ -8,6 +8,7 @@ If you have any problems please let me know!
 (http://www.cygwin.com/setup-x86_64.exe)
 
 2. Select the `dos2unix` package when installing Cygwin.
+    __Don't accidentally hit `Enter` when searching for this package! If you do, it will start the install without selecting this package!__
 
 3. Install nodejs (You'll want the x64.msi) https://nodejs.org/en/download/ 
 (https://nodejs.org/dist/v6.10.2/node-v6.10.2-x64.msi)
