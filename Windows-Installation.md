@@ -16,9 +16,7 @@ If you have any problems please let me know!
 
 5. Configure git once it finishes.
 
-6. Using the "Command Prompt with Ruby on Rails" run: \
-
-`git clone https://github.com/scytherswings/Plex-Board.git`
+6. `git clone https://github.com/scytherswings/Plex-Board.git` Using the "Command Prompt with Ruby on Rails" that you just used to configure git.
 
 7. `cd C:\Sites\Plex-Board`
 
