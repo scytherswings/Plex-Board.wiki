@@ -7,7 +7,11 @@ If you have any problems please let me know!
 1. Install Cygwin for your platform (x86_64 most likely) http://www.cygwin.com/  
 (http://www.cygwin.com/setup-x86_64.exe)
 
-2. Select the `dos2unix` package when installing Cygwin.
+    Previous installations of `cygwin` might affect this step. If you have issues you might consider rebooting.
+
+2. Select the `dos2unix` package when installing Cygwin. 
+
+    Make sure to select `All` when searching for the package! Then when you've found it, be sure to click on the `util`
 
     __Don't accidentally hit `Enter` when searching for this package! If you do, it will start the install without selecting this package!__
 
