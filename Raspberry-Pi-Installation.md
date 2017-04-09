@@ -29,7 +29,7 @@ This install took my Pi 3 about 1-1.5 hours to install since there's a lot of co
 
 6. `git clone https://github.com/scytherswings/Plex-Board.git && cd /opt/Plex-Board`
 
-7.`rvm install 2.3.4 && rvm use 2.3.4@plexdashboard --create`
+7. `rvm install 2.3.4 && rvm use 2.3.4@plexdashboard --create`
 
    This may take a while. It has to compile from source because RaspberryPi is ARM and binaries are compiled and available for x86 etc. Grab a coffee, have a smoke, and then a beer.
 Perhaps consider finding a new hobby, like watching paint dry. Artists do that all the time, right?
