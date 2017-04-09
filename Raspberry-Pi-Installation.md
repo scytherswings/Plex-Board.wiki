@@ -46,3 +46,4 @@ It also has to compile the assets and create the database. Put on a tv show or s
 10 `./startServer.sh`
 
 
+https://imgur.com/a/junGE
