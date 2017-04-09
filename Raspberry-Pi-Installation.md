@@ -17,7 +17,7 @@ BUG_REPORT_URL="http://www.raspbian.org/RaspbianBugs"
 
 This install took my Pi 3 about 1-1.5 hours to install since there's a lot of compilation involved. Be sure to have a beer handy.
 
-1. `sudo apt-get update; sudo apt-get install git bundler nodejs curl -y;`
+1. `sudo apt-get update; sudo apt-get install git bundler nodejs curl -y`
 
 2. `gpg2 --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 && curl -sSL https://get.rvm.io | bash -s stable`
 
@@ -29,7 +29,7 @@ This install took my Pi 3 about 1-1.5 hours to install since there's a lot of co
 
 7. `git clone https://github.com/scytherswings/Plex-Board.git && cd /opt/Plex-Board`
 
-6. `rvm install 2.3.4 && rvm use 2.3.4@plexdashboard --create`
+8.`rvm install 2.3.4 && rvm use 2.3.4@plexdashboard --create`
 
    This may take a while. It has to compile from source because RaspberryPi is ARM and binaries are compiled and available for x86 etc. Grab a coffee, have a smoke, and then a beer.
 Perhaps consider finding a new hobby, like watching paint dry. Artists do that all the time, right?
@@ -46,4 +46,6 @@ It also has to compile the assets and create the database. Put on a tv show or s
 10 `./startServer.sh`
 
 
-https://imgur.com/a/junGE
+#### Here's an imgur album of the install process. The commands are slightly different, I'll remake it again with one command per screenshot.
+
+http://imgur.com/a/junGE
