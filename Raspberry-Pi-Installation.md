@@ -1,4 +1,6 @@
-#### This was tested on a brand new Raspberry Pi 3 B+ with 
+### This was tested on a brand new Raspberry Pi 3 B+
+
+#### Raspberry Pi `uname -a` and `/etc/os-release`
 `Linux raspberrypi 4.4.50-v7+ #970 SMP Mon Feb 20 19:18:29 GMT 2017 armv7l GNU/Linux`
 
 ```
