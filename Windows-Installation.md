@@ -9,12 +9,6 @@ If you have any problems please let me know!
 
     Previous installations of `cygwin` might affect this step. If you have issues you might consider rebooting.
 
-2. Select the `dos2unix` package when installing Cygwin. 
-
-    Make sure to select `Full` when searching for the package! Then when you've found it, be sure to click on the `util`
-
-    __Don't accidentally hit `Enter` when searching for this package! If you do, it will start the install without selecting this package!__
-
 3. Install nodejs (You'll want the x64.msi) https://nodejs.org/en/download/ 
 (https://nodejs.org/dist/v6.10.2/node-v6.10.2-x64.msi)
 
@@ -30,9 +24,10 @@ If you have any problems please let me know!
 
 8. `gem install bundler`
 
-9. `C:\cygwin64\bin\dos2unix.exe serverSetup.sh`
+9. `TYPE serverSetup.sh | MORE /P > serverSetupWindows.sh` 
+This will convert the `\n` to `\r\n` for windows to use.
 
-10. `bash serverSetup.sh`
+10. `bash serverSetupWindows.sh`
 
 11. Edit `server_config.yml` to use a valid IP on the machine. You can see the available IP addresses from `ipconfig`.
  This file was located under `C:\Sites\Plex-Board\server_config.yml`
