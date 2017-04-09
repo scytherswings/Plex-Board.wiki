@@ -24,10 +24,10 @@ If you have any problems please let me know!
 
 8. `gem install bundler`
 
-9. `TYPE serverSetup.sh | MORE /P > serverSetupWindows.sh` 
+9. `TYPE serverSetup.sh | MORE /P > serverSetupConverted.sh && MOVE /y serverSetupConverted.sh serverSetup.sh` 
 This will convert the `\n` to `\r\n` for windows to use.
 
-10. `bash serverSetupWindows.sh`
+10. `bash serverSetup.sh`
 
 11. Edit `server_config.yml` to use a valid IP on the machine. You can see the available IP addresses from `ipconfig`.
  This file was located under `C:\Sites\Plex-Board\server_config.yml`
