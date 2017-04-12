@@ -25,7 +25,7 @@ If you have any problems please let me know!
 8. `gem install bundler`
 
 9. `TYPE serverSetup.sh | MORE /P > serverSetupConverted.sh && MOVE /y serverSetupConverted.sh serverSetup.sh` 
-This will convert the `\n` to `\r\n` for windows to use.
+This will convert the `\n` to `\r\n` for windows to use. Yes, `TYPE` is part of the command.
 
 10. `bash serverSetup.sh`
 
