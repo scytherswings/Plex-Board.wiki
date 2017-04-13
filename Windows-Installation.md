@@ -14,11 +14,11 @@ If you have any problems please let me know!
 
 4. Download and install RailsInstaller https://s3.amazonaws.com/railsinstaller/Windows/railsinstaller-3.3.0.exe
 
-5. Configure git once it finishes.
+5. Configure git once the installer finishes using the new command prompt window.
 
-6. `git clone https://github.com/scytherswings/Plex-Board.git` Using the "Command Prompt with Ruby on Rails" that you just used to configure git.
+7. Close and re-open "Command Prompt with Ruby on Rails" with administrator privileges. (Right-click on the application and hit "Run as administrator"). You should be at `C:\Sites`
 
-7. Close and re-open "Command Prompt with Ruby on Rails" with administrator priviliges. (Right-click on the application and hit "Run as administrator")
+6. `git clone https://github.com/scytherswings/Plex-Board.git`
 
 7. `cd C:\Sites\Plex-Board`
 
@@ -31,9 +31,7 @@ This will convert the `\n` to `\r\n` for windows to use. Yes, `TYPE` is part of 
 
 11. Edit `server_config.yml` to use a valid IP on the machine. You can see the available IP addresses from `ipconfig`.
  This file was located under `C:\Sites\Plex-Board\server_config.yml`
+  If you change `relative_root` then you will need to run `serverSetup.sh` again so that the generated
+  assets match the expected paths.
 
-12. To run the server: `bundle exec rails server puma -e production` --won't work currently because windows can't fork the process. need to edit `config/puma.rb` and change `daemonize true` to `daemonize false` 
-
-I will fix that soon. sorry.
-
-Viola!
+12. `bash startServer.sh` To start the server!
