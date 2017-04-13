@@ -15,9 +15,9 @@ SUPPORT_URL="http://www.raspbian.org/RaspbianForums"
 BUG_REPORT_URL="http://www.raspbian.org/RaspbianBugs"
 ```
 
-### Last tested on 4/9/2017
+### Last tested on 4/9/2017 with version [v0.11.0](https://github.com/scytherswings/Plex-Board/releases/tag/v0.11.0)
 
-This install took my Pi 3 about 1-1.5 hours to install since there's a lot of compilation involved. Be sure to have a beer handy.
+This install took my Pi 3 about 1-1.5 hours to install since there's a lot of compilation involved. Be sure to have a beer (or 6) handy.
 
 1. `sudo apt-get update; sudo apt-get install git bundler nodejs curl -y`
 
@@ -33,8 +33,7 @@ This install took my Pi 3 about 1-1.5 hours to install since there's a lot of co
 
 7. `rvm install 2.3.4 && rvm use 2.3.4@plexdashboard --create`
 
-   This may take a while. It has to compile from source because RaspberryPi is ARM and binaries are compiled and available for x86 etc. Grab a coffee, have a smoke, and then a beer.
-Perhaps consider finding a new hobby, like watching paint dry. Artists do that all the time, right?
+   This may take a while because it has to compile from source. Have 1 to 3 beers.
 
 8. `./serverSetup.sh`
 
@@ -43,7 +42,7 @@ It also has to compile the assets and create the database. Put on a tv show or s
 
 9. `ifconfig`
 
-    I had to set the values in `server_config.yml` to the ip address of my raspi to avoid getting errors about ipv6 binding to 0.0.0.0 etc. This step may be optional depending on the version of raspbian you have installed. The Pi 3  does seem to work OK with the default `server_config.yml` but if you can't open the webpage on `0.0.0.0:3000` then you'll want to edit this file.
+    I had to set the values in `server_config.yml` to the ip address of my raspi to avoid getting errors about ipv6 binding to 0.0.0.0 etc. This step may be optional depending on the version of raspbian you have installed. The Pi 3 does seem to work OK with the default `server_config.yml` but if you can't open the webpage on `0.0.0.0:3000` then you'll want to edit this file.
 
 10. `./startServer.sh`
 
