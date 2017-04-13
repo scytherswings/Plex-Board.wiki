@@ -32,3 +32,5 @@ If you have any problems please let me know!
   assets match the expected paths.
 
 12. `bash startServer.sh` To start the server!
+
+Note that if you kill the server with `Ctrl+C` it seems to leave behind a process. You'll need to kill `ruby` in the Task Manager if you want to be able to restart the process. I will figure out a fix for this soon. Perhaps in the form of a restart script.
