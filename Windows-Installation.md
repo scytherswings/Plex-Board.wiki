@@ -1,4 +1,4 @@
-#### These instructions were tested on Windows 10 as of 4/6/2017
+#### These instructions were tested on Windows 10 x64 as of 4/6/2017
 
 #### Please read through the instructions before you start! I don't want you to miss any steps.
 
