@@ -1,6 +1,8 @@
+### The new Windows curator updates seems to have changed how the native Windows environment variables interact with BASH commands, the process below *might* differ if you have updated to the Windows 10 CU
+
 #### These instructions were tested on Windows 10 x64 as of 4/6/2017
 
-#### Please read through the instructions before you start! I don't want you to miss any steps.
+##### Please read through the instructions before you start! I don't want you to miss any steps.
 
 If you have any problems please let me know!
 
