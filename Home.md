@@ -2,9 +2,15 @@
 
 ### Installation Guides:
 
-+ [Windows](https://github.com/scytherswings/Plex-Board/wiki/Windows-Installation)
++ [Windows](https://github.com/scytherswings/Plex-Board/wiki/Windows-Installation-Guide)
 
-+ [Raspberry Pi](https://github.com/scytherswings/Plex-Board/wiki/Raspberry-Pi-Installation)
++ [Raspberry Pi](https://github.com/scytherswings/Plex-Board/wiki/Raspberry-Pi-Installation-Guide)
+
+
+### Configuration Guides:
+
++ Reverse Proxy
+  + [NGINX](https://github.com/scytherswings/Plex-Board/wiki/NGINX-configuration-guide-for-reverse-proxy)
 
 
 There will be more guides to come. Docker coming soon too!
