@@ -6,6 +6,7 @@
 
 + [Raspberry Pi](https://github.com/scytherswings/Plex-Board/wiki/Raspberry-Pi-Installation-Guide)
 
++ [Docker](https://github.com/scytherswings/Plex-Board/wiki/Docker-Installation-Guide)
 
 ### Configuration Guides:
 
