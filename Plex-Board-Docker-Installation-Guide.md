@@ -32,6 +32,8 @@ Once you have configured Plex-Board you can copy the database to your local file
 
 `docker cp plex-board:/app/db/ /host/path/for/the/database`
 
+(You can open a docker CLI in the bottom left of Kitematic)
+
 http://stackoverflow.com/questions/22049212/docker-copy-file-from-container-to-host
 
 Kitematic will actually automatically recognize volumes and provide a way to configure them.
