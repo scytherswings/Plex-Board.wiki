@@ -1,5 +1,7 @@
 ## Easy Docker Installation via Docker Toolbox
 
+Tested on Windows 10 x64 4/15/2017. Instructions should be similar for OSX users.
+
 1. Get the [Docker Toolbox](https://www.docker.com/products/docker-toolbox) and install it.
 
 2. Start `Kitematic`
