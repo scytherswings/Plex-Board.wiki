@@ -36,3 +36,8 @@ If you have any problems please let me know!
 12. `bash startServer.sh` To start the server!
 
 Note that if you kill the server with `Ctrl+C` it seems to leave behind a process. You'll need to kill `ruby` in the Task Manager if you want to be able to restart the process. I will figure out a fix for this soon. Perhaps in the form of a restart script.
+
+## Debugging
+
+Make sure you have `nodejs` installed and it is usable. You can check this with `node -v` if that returns a version then you are good. If not, and you know nodejs is installed, then try rebooting.
+
