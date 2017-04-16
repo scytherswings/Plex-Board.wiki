@@ -14,4 +14,4 @@
   + [NGINX](https://github.com/scytherswings/Plex-Board/wiki/NGINX-configuration-guide-for-reverse-proxy)
 
 
-There will be more guides to come. Docker coming soon too!
+There will be more guides to come.
