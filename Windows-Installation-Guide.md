@@ -39,24 +39,24 @@ Note that if you kill the server with `Ctrl+C` it seems to leave behind a proces
 
 ## Debugging
 
-Make sure you have `nodejs` installed and it is usable. You can check this with `node -v` if that returns a version then you are good. If not, and you know nodejs is installed, then try rebooting.
++ Make sure you have `nodejs` installed and it is usable. You can check this with `node -v` if that returns a version then you are good. If not, and you know nodejs is installed, then try rebooting.
 
-If you see `serverSetup.sh` barf with an error like:
+    If you see `serverSetup.sh` barf with an error like:
 
-```
-rake aborted!
-TypeError: Object doesn't support this property or method
-```
+    ```
+    rake aborted!
+    TypeError: Object doesn't support this property or method
+    ```
 
-Or:
+    Or:
 
-```
-ActionView::Template::Error (Current ExecJS runtime does't support ES5. Please install node.js.):
-```
+    ```
+    ActionView::Template::Error (Current ExecJS runtime does't support ES5. Please install node.js.):
+    ```
 
-That means you don't have nodejs installed. If you installed it already then do a reboot.
+    That means you don't have nodejs installed. If you installed it already then do a reboot.
 
 
-If you see a file permissions error for loading an image you might need to change the `Plex-Board/public/images` folder to have permissions to be accessible by `everyone`. 
++ If you see a file permissions error for loading an image you might need to change the `Plex-Board/public/images` folder to have permissions to be accessible by `everyone`. 
 
 
