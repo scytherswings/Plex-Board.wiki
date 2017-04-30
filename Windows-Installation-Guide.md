@@ -4,7 +4,7 @@
 
 ##### Please read through the instructions before you start! I don't want you to miss any steps.
 
-If you have any problems please let me know!
+If you have any problems please submit an issue [HERE](https://github.com/scytherswings/Plex-Board/issues/new)!
 
 1. Install Cygwin for your platform (x86_64 most likely) http://www.cygwin.com/  
 (http://www.cygwin.com/setup-x86_64.exe)
