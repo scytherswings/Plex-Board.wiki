@@ -2,11 +2,14 @@
 
 ### Installation Guides:
 
-+ [Windows](https://github.com/scytherswings/Plex-Board/wiki/Windows-Installation-Guide)
++ [Ubuntu - Readme has instructions](https://github.com/scytherswings/Plex-Board)
+
++ [Docker](https://github.com/scytherswings/Plex-Board/wiki/Docker-Installation-Guide)
 
 + [Raspberry Pi](https://github.com/scytherswings/Plex-Board/wiki/Raspberry-Pi-Installation-Guide)
 
-+ [Docker](https://github.com/scytherswings/Plex-Board/wiki/Docker-Installation-Guide)
++ [Windows - not actively supported](https://github.com/scytherswings/Plex-Board/wiki/Windows-Installation-Guide)
+
 
 ### Configuration Guides:
 
